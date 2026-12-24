@@ -1,7 +1,7 @@
 {
-  "generated_at": 1798032167069,
+  "generated_at": 1798119038729,
   "source_id": "lichess:ranking-de-xadrez-online-capixaba",
-  "count": 2,
+  "count": 1,
   "players": [
     {
       "username": "lenhador",
@@ -24,36 +24,9 @@
       "bullet_diff": 0,
       "rapid_diff": 0,
       "position": 1,
-      "position_change": 5,
-      "position_arrow": "▲",
+      "position_change": 0,
+      "position_arrow": "→",
       "blitz_status": "manteve",
-      "bullet_status": "manteve",
-      "rapid_status": "manteve"
-    },
-    {
-      "username": "depizzol",
-      "name": "Sem nome registrado",
-      "profile": "https://lichess.org/@/depizzol",
-      "title": null,
-      "country_code": null,
-      "blitz": 1421,
-      "bullet": 1053,
-      "rapid": 1582,
-      "blitz_peak": 1421,
-      "bullet_peak": 1053,
-      "rapid_peak": 1582,
-      "seenAt": 1798007557755,
-      "country_name": null,
-      "blitz_country_rank": null,
-      "bullet_country_rank": null,
-      "rapid_country_rank": null,
-      "blitz_diff": -18,
-      "bullet_diff": 0,
-      "rapid_diff": 0,
-      "position": 2,
-      "position_change": 10,
-      "position_arrow": "▲",
-      "blitz_status": "caiu",
       "bullet_status": "manteve",
       "rapid_status": "manteve"
     }
